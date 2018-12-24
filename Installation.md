@@ -16,6 +16,15 @@ Open the RRobotsV2.sln file in visual studio and compile. Make it is compiling a
 # Linux
 Download the git and in terminal
 
+Prequisits:
+* SDL2
+* SDL2_image
+* SDL2_mixer
+* SDL2_net
+* SDL2_ttf
+* Cmake
+* gcc/g++
+
 `cmake CMakeLists.txt`
 
 `make`
