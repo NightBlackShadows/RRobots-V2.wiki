@@ -1,5 +1,15 @@
+# Windows
+Begin with downloading Visual studio community edition and installing it.
 
+Download SDL2, SDL2_image, SDL2_mixer, SDL2_net and SDL2_ttf and extract them to C:/lib/
 
+The versions used in the project are:
+
+* [SDL2-2.0.8](https://www.libsdl.org/release/SDL2-2.0.8.zip)
+* [SDL2_ttf-2.0.14](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14-win32-x86.zip)
+* [SDL2_image-2.0.3](https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.3-win32-x86.zip)
+* [SDL2_mixer-2.0.2](https://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-2.0.2-win32-x86.zip)
+* [SDL2_net-2.0.1](https://www.libsdl.org/projects/SDL_net/release/SDL2_net-2.0.1-win32-x86.zip)
 
 # Linux
 Download the git and in terminal
